@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "dash",
+  "type": "mcp",
+  "name": "Dash",
+  "tagline": "Connect Cline to Dash, the AI teammate you can text or email.",
+  "description": "Ask Dash to do work, schedule tasks and use connected apps from Cline. Sign in with a paid Dash workspace. Your workspace permissions and approval rules apply.",
+  "author": { "name": "Dash" },
+  "tags": ["productivity"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["dash", "--transport", "http", "https://api.dashpup.ai/mcp/platform"]
+  },
+  "homepage": "https://dashpup.ai/help/use-dash-as-an-mcp-server/",
+  "repo": "https://github.com/dash-pup/dash-mcp"
+}
